@@ -20,10 +20,15 @@
 
 ---
 
-## صورة من المثبّت
+## صور من داخل اللعبة والمثبّت
 
 <p align="center">
-  <img src="assets/screenshots/installer.png" width="560" alt="واجهة مثبّت تعريب Call of Duty 4" />
+  <img src="assets/screenshots/ingame_menu.jpg" width="410" alt="القائمة الرئيسية بالعربية" />
+  <img src="assets/screenshots/ingame_missions.jpg" width="410" alt="قائمة المهمات بالعربية" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/ingame_gameplay.jpg" width="410" alt="الحوارات والأهداف داخل اللعب بالعربية" />
+  <img src="assets/screenshots/installer.png" width="320" alt="واجهة مثبّت تعريب Call of Duty 4" />
 </p>
 
 ---
