@@ -1,0 +1,5 @@
+on
+# on  = the font tables get 23 extra characters: ALL Latin capitals A-Z stay real letters (key names like F, weapon names like USP),
+#       and all Arabic shapes are kept. The same number of bytes is taken from the developer console font, so the file length does not change.
+# off = old method: capitals are Arabic shapes, except the ones listed in keep_caps.txt.
+# If you change this file, rebuild ALL files (3_بناء_الملفات.bat) and install them together.
