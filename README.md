@@ -20,6 +20,14 @@
 
 ---
 
+## صورة من المثبّت
+
+<p align="center">
+  <img src="assets/screenshots/installer.png" width="560" alt="واجهة مثبّت تعريب Call of Duty 4" />
+</p>
+
+---
+
 ## للاعبين: طريقة التثبيت في 3 خطوات
 
 1. نزّل ملف **`CoD4_Arabic.exe`** من صفحة [**التحميلات (Releases)**](https://github.com/Reda6Dev/CoD4-Arabic-Tools/releases).
